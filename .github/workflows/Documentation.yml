@@ -20,7 +20,7 @@ jobs:
     steps:
 
     - name: '🧰 Repository Checkout'
-      uses: actions/checkout@v5
+      uses: actions/checkout@v6
 
     - name: '🛠️ Modifying Doxyfile'
       run: |
@@ -47,7 +47,7 @@ jobs:
     steps:
 
     - name: '🧰 Repository Checkout'
-      uses: actions/checkout@v5
+      uses: actions/checkout@v6
       with:
         fetch-depth: 0
 
@@ -72,7 +72,7 @@ jobs:
     steps:
 
     - name: '🧰 Repository Checkout'
-      uses: actions/checkout@v5
+      uses: actions/checkout@v6
 
     - name: '📥 Download Artifacts'
       uses: actions/download-artifact@v5
